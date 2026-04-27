@@ -1,4 +1,5 @@
 # 🫀 Heart Disease Classifier — ML Exercise
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sarasanchezes-bot/ml-heart-disease-classifier/blob/main/heart_disease_classifier_ipynb.ipynb)
 
 ## 📌 Descripción
 Proyecto de clasificación con Machine Learning que predice el riesgo de enfermedad cardíaca comparando 6 algoritmos y seleccionando el mejor por accuracy. Incluye interfaz interactiva con `ipywidgets`.
